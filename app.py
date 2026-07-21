@@ -94,11 +94,23 @@ flag_summary = pd.DataFrame({
     "% of all requests": flag_pct.values,
 })
 
-left, right = st.columns([2, 3])
+left, right = st.columns([3, 2])
 with left:
-    st.dataframe(flag_summary, hide_index=True, use_container_width=True)
+    st.dataframe(
+        flag_summary,
+        hide_index=True,
+        use_container_width=True,
+        column_config={
+            "Reason": st.column_config.TextColumn("Reason", width="large"),
+        },
+    )
 with right:
-    st.bar_chart(flag_summary.set_index("Reason")["% of all requests"])
+    # Horizontal bar chart: long flag-reason labels get room to display
+    # in full instead of being truncated on a vertical chart's x-axis.
+    st.bar_chart(
+        flag_summary.set_index("Reason")["% of all requests"],
+        horizontal=True,
+    )
 
 st.divider()
 
