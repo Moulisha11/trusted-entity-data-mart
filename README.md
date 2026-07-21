@@ -12,18 +12,18 @@ automated system, or whether it still needs a person.
 Status: in progress. Built as a portfolio project with synthetic data,
 not a production system.
 
-**Quick look:** a lightweight Streamlit dashboard (`app.py`) sits on top of
-the dbt marts as a 30-second front door — overall AI-readiness rate, top
-reasons requests need review, routing quality by request type, and a sample
-of flagged requests with explanations. Run it with:
+**Live demo:** [trusted-entity-data-mart-ueqdzi9ygez6vumcsrzyyl.streamlit.app](https://trusted-entity-data-mart-ueqdzi9ygez6vumcsrzyyl.streamlit.app/) —
+a 30-second front door on top of the dbt marts below: overall AI-readiness
+rate, top reasons requests need review, routing quality by request type, and
+a sample of flagged requests with explanations. Every number it shows comes
+directly from the dbt marts, not a separate calculation.
+
+To run it yourself locally instead:
 
 ```bash
+dbt build            # builds dev.duckdb from the models below
 streamlit run app.py
 ```
-
-(after `dbt build` has created `dev.duckdb` in the same folder). This is a
-thin viewer only — every number it shows comes directly from the dbt marts
-below, not a separate calculation.
 
 ## 1. Problem
 
