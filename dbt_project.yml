@@ -1,0 +1,27 @@
+name: 'trusted_entity_data_mart'
+version: '1.0.0'
+config-version: 2
+
+profile: 'trusted_entity_data_mart'
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  trusted_entity_data_mart:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: view
+    marts:
+      +materialized: table
+
+seeds:
+  trusted_entity_data_mart: {}

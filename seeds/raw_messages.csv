@@ -1,0 +1,693 @@
+message_id,request_id,sent_at,sender_type,message_text
+MSG-30000,REQ-9000,2026-06-25T07:21:29.930446,customer,please route to the right team
+MSG-30001,REQ-9001,2026-07-21T11:21:29.930446,customer,requesting an update on the current status
+MSG-30002,REQ-9001,2026-07-21T11:21:29.930446,agent,the Ortizland location again
+MSG-30003,REQ-9002,2026-07-17T11:21:29.930446,customer,checking in on progress for this ticket
+MSG-30004,REQ-9002,2026-07-17T11:21:29.930446,agent,please route to the right team
+MSG-30005,REQ-9003,2026-07-02T09:21:29.930446,customer,"this is urgent, please help"
+MSG-30006,REQ-9003,2026-07-02T09:21:29.930446,agent,checking in on progress for this ticket
+MSG-30007,REQ-9004,2026-07-12T02:21:29.930446,customer,checking in on progress for this ticket
+MSG-30008,REQ-9005,2026-06-30T21:21:29.930446,customer,please confirm receipt of this request
+MSG-30009,REQ-9005,2026-06-30T21:21:29.930446,customer,please route to the right team
+MSG-30010,REQ-9006,2026-06-14T05:21:29.930446,customer,please route to the right team
+MSG-30011,REQ-9006,2026-06-14T05:21:29.930446,customer,requesting an update on the current status
+MSG-30012,REQ-9007,2026-07-20T19:21:29.930446,customer,"this is urgent, please help"
+MSG-30013,REQ-9008,2026-06-15T12:21:29.930446,customer,requesting an update on the current status
+MSG-30014,REQ-9009,2026-05-27T08:21:29.930446,customer,requesting an update on the current status
+MSG-30015,REQ-9010,2026-06-20T23:21:29.930446,customer,attaching additional details as requested
+MSG-30016,REQ-9010,2026-06-20T23:21:29.930446,customer,attaching additional details as requested
+MSG-30017,REQ-9011,2026-05-03T15:21:29.930446,customer,requesting an update on the current status
+MSG-30018,REQ-9012,2026-06-20T05:21:29.930446,customer,attaching additional details as requested
+MSG-30019,REQ-9013,2026-06-21T19:21:29.930446,customer,please route to the right team
+MSG-30020,REQ-9014,2026-07-14T20:21:29.930446,customer,our usual site
+MSG-30021,REQ-9014,2026-07-14T20:21:29.930446,customer,attaching additional details as requested
+MSG-30022,REQ-9014,2026-07-14T20:21:29.930446,agent,please route to the right team
+MSG-30023,REQ-9015,2026-05-22T23:21:29.930446,customer,"this is urgent, please help"
+MSG-30024,REQ-9016,2026-06-09T00:21:29.930446,customer,please confirm receipt of this request
+MSG-30025,REQ-9017,2026-06-01T13:21:29.930446,customer,please route to the right team
+MSG-30026,REQ-9018,2026-05-06T17:21:29.930446,customer,the Port Christina location again
+MSG-30027,REQ-9019,2026-06-06T12:21:29.930446,customer,attaching additional details as requested
+MSG-30028,REQ-9019,2026-06-06T12:21:29.930446,customer,please confirm receipt of this request
+MSG-30029,REQ-9020,2026-06-23T22:21:29.930446,customer,same issue as last time
+MSG-30030,REQ-9020,2026-06-23T22:21:29.930446,agent,please route to the right team
+MSG-30031,REQ-9021,2026-06-28T15:21:29.930446,customer,please confirm receipt of this request
+MSG-30032,REQ-9022,2026-06-03T02:21:29.930446,customer,attaching additional details as requested
+MSG-30033,REQ-9023,2026-07-04T14:21:29.930446,customer,attaching additional details as requested
+MSG-30034,REQ-9024,2026-05-26T05:21:29.930446,customer,"this is urgent, please help"
+MSG-30035,REQ-9025,2026-06-14T10:21:29.930446,customer,"this is urgent, please help"
+MSG-30036,REQ-9026,2026-05-04T04:21:29.930446,customer,"this is urgent, please help"
+MSG-30037,REQ-9026,2026-05-04T04:21:29.930446,agent,attaching additional details as requested
+MSG-30038,REQ-9026,2026-05-04T04:21:29.930446,agent,please confirm receipt of this request
+MSG-30039,REQ-9027,2026-06-16T18:21:29.930446,customer,attaching additional details as requested
+MSG-30040,REQ-9027,2026-06-16T18:21:29.930446,agent,requesting an update on the current status
+MSG-30041,REQ-9027,2026-06-16T18:21:29.930446,agent,same issue as last time
+MSG-30042,REQ-9028,2026-05-08T18:21:29.930446,customer,please route to the right team
+MSG-30043,REQ-9029,2026-06-23T03:21:29.930446,customer,attaching additional details as requested
+MSG-30044,REQ-9029,2026-06-23T03:21:29.930446,customer,"this is urgent, please help"
+MSG-30045,REQ-9030,2026-05-17T04:21:29.930446,customer,checking in on progress for this ticket
+MSG-30046,REQ-9030,2026-05-17T04:21:29.930446,customer,the Janetmouth location again
+MSG-30047,REQ-9031,2026-04-27T20:21:29.930446,customer,the West Robertfort location again
+MSG-30048,REQ-9032,2026-07-05T04:21:29.930446,customer,checking in on progress for this ticket
+MSG-30049,REQ-9033,2026-05-06T21:21:29.930446,customer,please confirm receipt of this request
+MSG-30050,REQ-9034,2026-07-04T04:21:29.930446,customer,please route to the right team
+MSG-30051,REQ-9035,2026-05-21T11:21:29.930446,customer,please confirm receipt of this request
+MSG-30052,REQ-9036,2026-07-10T18:21:29.930446,customer,"this is urgent, please help"
+MSG-30053,REQ-9037,2026-05-15T12:21:29.930446,customer,requesting an update on the current status
+MSG-30054,REQ-9038,2026-04-27T02:21:29.930446,customer,please route to the right team
+MSG-30055,REQ-9038,2026-04-27T02:21:29.930446,customer,requesting an update on the current status
+MSG-30056,REQ-9038,2026-04-27T02:21:29.930446,agent,checking in on progress for this ticket
+MSG-30057,REQ-9039,2026-05-26T15:21:29.930446,customer,"this is urgent, please help"
+MSG-30058,REQ-9040,2026-05-26T23:21:29.930446,customer,"this is urgent, please help"
+MSG-30059,REQ-9040,2026-05-26T23:21:29.930446,customer,please confirm receipt of this request
+MSG-30060,REQ-9041,2026-06-17T22:21:29.930446,customer,attaching additional details as requested
+MSG-30061,REQ-9042,2026-06-17T21:21:29.930446,customer,the New Katieport location again
+MSG-30062,REQ-9042,2026-06-17T21:21:29.930446,customer,please route to the right team
+MSG-30063,REQ-9042,2026-06-17T21:21:29.930446,agent,requesting an update on the current status
+MSG-30064,REQ-9043,2026-05-22T16:21:29.930446,customer,our usual site
+MSG-30065,REQ-9044,2026-05-15T10:21:29.930446,customer,the West Edwardview location again
+MSG-30066,REQ-9045,2026-05-04T10:21:29.930446,customer,"this is urgent, please help"
+MSG-30067,REQ-9046,2026-07-20T10:21:29.930446,customer,"this is urgent, please help"
+MSG-30068,REQ-9047,2026-06-02T03:21:29.930446,customer,attaching additional details as requested
+MSG-30069,REQ-9048,2026-04-29T01:21:29.930446,customer,checking in on progress for this ticket
+MSG-30070,REQ-9049,2026-05-29T09:21:29.930446,customer,attaching additional details as requested
+MSG-30071,REQ-9050,2026-07-02T08:21:29.930446,customer,our usual site
+MSG-30072,REQ-9051,2026-05-30T11:21:29.930446,customer,please confirm receipt of this request
+MSG-30073,REQ-9051,2026-05-30T11:21:29.930446,customer,attaching additional details as requested
+MSG-30074,REQ-9052,2026-07-01T23:21:29.930446,customer,please confirm receipt of this request
+MSG-30075,REQ-9053,2026-04-23T04:21:29.930446,customer,not sure which account this is under
+MSG-30076,REQ-9054,2026-06-19T12:21:29.930446,customer,please route to the right team
+MSG-30077,REQ-9055,2026-05-17T17:21:29.930446,customer,attaching additional details as requested
+MSG-30078,REQ-9056,2026-07-22T07:21:29.930446,customer,"this is urgent, please help"
+MSG-30079,REQ-9057,2026-05-09T11:21:29.930446,customer,our usual site
+MSG-30080,REQ-9058,2026-04-24T18:21:29.930446,customer,attaching additional details as requested
+MSG-30081,REQ-9059,2026-07-14T21:21:29.930446,customer,the Robertafurt location again
+MSG-30082,REQ-9059,2026-07-14T21:21:29.930446,agent,checking in on progress for this ticket
+MSG-30083,REQ-9060,2026-07-10T21:21:29.930446,customer,checking in on progress for this ticket
+MSG-30084,REQ-9061,2026-07-13T17:21:29.930446,customer,please confirm receipt of this request
+MSG-30085,REQ-9061,2026-07-13T17:21:29.930446,customer,please route to the right team
+MSG-30086,REQ-9062,2026-05-30T06:21:29.930446,customer,checking in on progress for this ticket
+MSG-30087,REQ-9062,2026-05-30T06:21:29.930446,agent,attaching additional details as requested
+MSG-30088,REQ-9062,2026-05-30T06:21:29.930446,agent,attaching additional details as requested
+MSG-30089,REQ-9063,2026-05-14T00:21:29.930446,customer,please confirm receipt of this request
+MSG-30090,REQ-9064,2026-05-22T09:21:29.930446,customer,attaching additional details as requested
+MSG-30091,REQ-9065,2026-07-18T12:21:29.930446,customer,requesting an update on the current status
+MSG-30092,REQ-9066,2026-07-20T03:21:29.930446,customer,checking in on progress for this ticket
+MSG-30093,REQ-9067,2026-06-10T13:21:29.930446,customer,checking in on progress for this ticket
+MSG-30094,REQ-9068,2026-06-12T03:21:29.930446,customer,attaching additional details as requested
+MSG-30095,REQ-9069,2026-05-22T14:21:29.930446,customer,please route to the right team
+MSG-30096,REQ-9069,2026-05-22T14:21:29.930446,agent,attaching additional details as requested
+MSG-30097,REQ-9070,2026-07-11T22:21:29.930446,customer,please confirm receipt of this request
+MSG-30098,REQ-9071,2026-05-08T21:21:29.930446,customer,please route to the right team
+MSG-30099,REQ-9071,2026-05-08T21:21:29.930446,customer,requesting an update on the current status
+MSG-30100,REQ-9072,2026-06-29T11:21:29.930446,customer,same issue as last time
+MSG-30101,REQ-9073,2026-05-07T09:21:29.930446,customer,requesting an update on the current status
+MSG-30102,REQ-9073,2026-05-07T09:21:29.930446,customer,not sure which account this is under
+MSG-30103,REQ-9073,2026-05-07T09:21:29.930446,customer,our usual site
+MSG-30104,REQ-9074,2026-06-07T21:21:29.930446,customer,checking in on progress for this ticket
+MSG-30105,REQ-9075,2026-07-18T03:21:29.930446,customer,attaching additional details as requested
+MSG-30106,REQ-9076,2026-07-10T02:21:29.930446,customer,our usual site
+MSG-30107,REQ-9077,2026-04-27T20:21:29.930446,customer,checking in on progress for this ticket
+MSG-30108,REQ-9078,2026-06-20T06:21:29.930446,customer,"this is urgent, please help"
+MSG-30109,REQ-9078,2026-06-20T06:21:29.930446,agent,"this is urgent, please help"
+MSG-30110,REQ-9079,2026-07-14T22:21:29.930446,customer,"this is urgent, please help"
+MSG-30111,REQ-9080,2026-05-20T09:21:29.930446,customer,please route to the right team
+MSG-30112,REQ-9081,2026-04-30T07:21:29.930446,customer,attaching additional details as requested
+MSG-30113,REQ-9081,2026-04-30T07:21:29.930446,agent,please route to the right team
+MSG-30114,REQ-9082,2026-07-14T15:21:29.930446,customer,please confirm receipt of this request
+MSG-30115,REQ-9082,2026-07-14T15:21:29.930446,agent,attaching additional details as requested
+MSG-30116,REQ-9082,2026-07-14T15:21:29.930446,customer,checking in on progress for this ticket
+MSG-30117,REQ-9083,2026-05-01T12:21:29.930446,customer,our usual site
+MSG-30118,REQ-9084,2026-07-07T19:21:29.930446,customer,requesting an update on the current status
+MSG-30119,REQ-9085,2026-05-07T16:21:29.930446,customer,attaching additional details as requested
+MSG-30120,REQ-9086,2026-05-15T03:21:29.930446,customer,checking in on progress for this ticket
+MSG-30121,REQ-9087,2026-06-08T11:21:29.930446,customer,"this is urgent, please help"
+MSG-30122,REQ-9088,2026-06-20T15:21:29.930446,customer,"this is urgent, please help"
+MSG-30123,REQ-9089,2026-06-17T21:21:29.930446,customer,please route to the right team
+MSG-30124,REQ-9090,2026-06-10T14:21:29.930446,customer,attaching additional details as requested
+MSG-30125,REQ-9090,2026-06-10T14:21:29.930446,agent,requesting an update on the current status
+MSG-30126,REQ-9091,2026-07-15T15:21:29.930446,customer,"this is urgent, please help"
+MSG-30127,REQ-9092,2026-06-13T08:21:29.930446,customer,checking in on progress for this ticket
+MSG-30128,REQ-9092,2026-06-13T08:21:29.930446,agent,"this is urgent, please help"
+MSG-30129,REQ-9093,2026-07-19T10:21:29.930446,customer,please confirm receipt of this request
+MSG-30130,REQ-9094,2026-07-02T20:21:29.930446,customer,not sure which account this is under
+MSG-30131,REQ-9095,2026-07-17T08:21:29.930446,customer,"this is urgent, please help"
+MSG-30132,REQ-9096,2026-07-05T11:21:29.930446,customer,please confirm receipt of this request
+MSG-30133,REQ-9097,2026-06-08T22:21:29.930446,customer,please confirm receipt of this request
+MSG-30134,REQ-9098,2026-07-09T16:21:29.930446,customer,please confirm receipt of this request
+MSG-30135,REQ-9098,2026-07-09T16:21:29.930446,customer,please route to the right team
+MSG-30136,REQ-9098,2026-07-09T16:21:29.930446,customer,please confirm receipt of this request
+MSG-30137,REQ-9099,2026-06-05T06:21:29.930446,customer,checking in on progress for this ticket
+MSG-30138,REQ-9100,2026-05-04T18:21:29.930446,customer,checking in on progress for this ticket
+MSG-30139,REQ-9100,2026-05-04T18:21:29.930446,agent,requesting an update on the current status
+MSG-30140,REQ-9101,2026-06-03T13:21:29.930446,customer,please confirm receipt of this request
+MSG-30141,REQ-9102,2026-05-27T09:21:29.930446,customer,requesting an update on the current status
+MSG-30142,REQ-9103,2026-05-07T06:21:29.930446,customer,checking in on progress for this ticket
+MSG-30143,REQ-9104,2026-04-28T02:21:29.930446,customer,requesting an update on the current status
+MSG-30144,REQ-9104,2026-04-28T02:21:29.930446,customer,please route to the right team
+MSG-30145,REQ-9105,2026-05-30T05:21:29.930446,customer,please confirm receipt of this request
+MSG-30146,REQ-9106,2026-06-26T12:21:29.930446,customer,not sure which account this is under
+MSG-30147,REQ-9106,2026-06-26T12:21:29.930446,customer,requesting an update on the current status
+MSG-30148,REQ-9107,2026-06-16T19:21:29.930446,customer,checking in on progress for this ticket
+MSG-30149,REQ-9108,2026-07-22T15:21:29.930446,customer,same issue as last time
+MSG-30150,REQ-9108,2026-07-22T15:21:29.930446,customer,"this is urgent, please help"
+MSG-30151,REQ-9108,2026-07-22T15:21:29.930446,agent,please route to the right team
+MSG-30152,REQ-9109,2026-06-20T17:21:29.930446,customer,please route to the right team
+MSG-30153,REQ-9110,2026-06-28T21:21:29.930446,customer,not sure which account this is under
+MSG-30154,REQ-9111,2026-05-02T11:21:29.930446,customer,the Barberburgh location again
+MSG-30155,REQ-9112,2026-05-22T22:21:29.930446,customer,please confirm receipt of this request
+MSG-30156,REQ-9113,2026-06-21T13:21:29.930446,customer,not sure which account this is under
+MSG-30157,REQ-9114,2026-05-12T09:21:29.930446,customer,same issue as last time
+MSG-30158,REQ-9115,2026-06-25T21:21:29.930446,customer,please route to the right team
+MSG-30159,REQ-9116,2026-07-10T14:21:29.930446,customer,please route to the right team
+MSG-30160,REQ-9117,2026-06-03T14:21:29.930446,customer,please confirm receipt of this request
+MSG-30161,REQ-9118,2026-05-03T11:21:29.930446,customer,please confirm receipt of this request
+MSG-30162,REQ-9118,2026-05-03T11:21:29.930446,agent,checking in on progress for this ticket
+MSG-30163,REQ-9119,2026-06-08T06:21:29.930446,customer,please confirm receipt of this request
+MSG-30164,REQ-9119,2026-06-08T06:21:29.930446,agent,not sure which account this is under
+MSG-30165,REQ-9120,2026-05-01T05:21:29.930446,customer,requesting an update on the current status
+MSG-30166,REQ-9120,2026-05-01T05:21:29.930446,agent,attaching additional details as requested
+MSG-30167,REQ-9121,2026-06-03T21:21:29.930446,customer,"this is urgent, please help"
+MSG-30168,REQ-9122,2026-06-01T12:21:29.930446,customer,please route to the right team
+MSG-30169,REQ-9123,2026-06-27T06:21:29.930446,customer,"this is urgent, please help"
+MSG-30170,REQ-9124,2026-05-17T02:21:29.930446,customer,requesting an update on the current status
+MSG-30171,REQ-9124,2026-05-17T02:21:29.930446,agent,attaching additional details as requested
+MSG-30172,REQ-9124,2026-05-17T02:21:29.930446,agent,"this is urgent, please help"
+MSG-30173,REQ-9125,2026-07-16T05:21:29.930446,customer,"this is urgent, please help"
+MSG-30174,REQ-9126,2026-06-17T20:21:29.930446,customer,requesting an update on the current status
+MSG-30175,REQ-9127,2026-05-22T12:21:29.930446,customer,"this is urgent, please help"
+MSG-30176,REQ-9128,2026-06-21T04:21:29.930446,customer,please route to the right team
+MSG-30177,REQ-9129,2026-07-08T23:21:29.930446,customer,please confirm receipt of this request
+MSG-30178,REQ-9129,2026-07-08T23:21:29.930446,customer,attaching additional details as requested
+MSG-30179,REQ-9129,2026-07-08T23:21:29.930446,agent,checking in on progress for this ticket
+MSG-30180,REQ-9130,2026-05-28T21:21:29.930446,customer,same issue as last time
+MSG-30181,REQ-9131,2026-05-04T02:21:29.930446,customer,please confirm receipt of this request
+MSG-30182,REQ-9132,2026-06-26T06:21:29.930446,customer,attaching additional details as requested
+MSG-30183,REQ-9132,2026-06-26T06:21:29.930446,agent,requesting an update on the current status
+MSG-30184,REQ-9133,2026-07-15T05:21:29.930446,customer,please route to the right team
+MSG-30185,REQ-9134,2026-07-22T10:21:29.930446,customer,our usual site
+MSG-30186,REQ-9135,2026-07-02T18:21:29.930446,customer,our usual site
+MSG-30187,REQ-9136,2026-04-29T02:21:29.930446,customer,requesting an update on the current status
+MSG-30188,REQ-9137,2026-07-12T11:21:29.930446,customer,checking in on progress for this ticket
+MSG-30189,REQ-9138,2026-05-23T13:21:29.930446,customer,attaching additional details as requested
+MSG-30190,REQ-9139,2026-06-11T10:21:29.930446,customer,requesting an update on the current status
+MSG-30191,REQ-9139,2026-06-11T10:21:29.930446,customer,checking in on progress for this ticket
+MSG-30192,REQ-9140,2026-06-06T02:21:29.930446,customer,requesting an update on the current status
+MSG-30193,REQ-9140,2026-06-06T02:21:29.930446,customer,"this is urgent, please help"
+MSG-30194,REQ-9141,2026-06-07T12:21:29.930446,customer,attaching additional details as requested
+MSG-30195,REQ-9142,2026-07-12T00:21:29.930446,customer,please confirm receipt of this request
+MSG-30196,REQ-9143,2026-04-28T01:21:29.930446,customer,"this is urgent, please help"
+MSG-30197,REQ-9144,2026-07-14T01:21:29.930446,customer,requesting an update on the current status
+MSG-30198,REQ-9144,2026-07-14T01:21:29.930446,agent,"this is urgent, please help"
+MSG-30199,REQ-9145,2026-06-17T07:21:29.930446,customer,attaching additional details as requested
+MSG-30200,REQ-9146,2026-07-20T10:21:29.930446,customer,our usual site
+MSG-30201,REQ-9146,2026-07-20T10:21:29.930446,agent,"this is urgent, please help"
+MSG-30202,REQ-9147,2026-07-09T00:21:29.930446,customer,"this is urgent, please help"
+MSG-30203,REQ-9148,2026-07-09T17:21:29.930446,customer,checking in on progress for this ticket
+MSG-30204,REQ-9149,2026-05-28T15:21:29.930446,customer,checking in on progress for this ticket
+MSG-30205,REQ-9150,2026-04-25T23:21:29.930446,customer,please route to the right team
+MSG-30206,REQ-9151,2026-05-23T15:21:29.930446,customer,"this is urgent, please help"
+MSG-30207,REQ-9152,2026-06-09T06:21:29.930446,customer,please route to the right team
+MSG-30208,REQ-9153,2026-07-15T03:21:29.930446,customer,attaching additional details as requested
+MSG-30209,REQ-9154,2026-05-26T03:21:29.930446,customer,same issue as last time
+MSG-30210,REQ-9154,2026-05-26T03:21:29.930446,customer,"this is urgent, please help"
+MSG-30211,REQ-9154,2026-05-26T03:21:29.930446,customer,checking in on progress for this ticket
+MSG-30212,REQ-9155,2026-05-17T22:21:29.930446,customer,checking in on progress for this ticket
+MSG-30213,REQ-9156,2026-07-17T06:21:29.930446,customer,please route to the right team
+MSG-30214,REQ-9157,2026-07-22T17:21:29.930446,customer,"this is urgent, please help"
+MSG-30215,REQ-9157,2026-07-22T17:21:29.930446,customer,"this is urgent, please help"
+MSG-30216,REQ-9158,2026-05-23T10:21:29.930446,customer,please confirm receipt of this request
+MSG-30217,REQ-9159,2026-05-01T04:21:29.930446,customer,"this is urgent, please help"
+MSG-30218,REQ-9160,2026-06-02T15:21:29.930446,customer,checking in on progress for this ticket
+MSG-30219,REQ-9161,2026-05-09T08:21:29.930446,customer,please confirm receipt of this request
+MSG-30220,REQ-9162,2026-05-13T05:21:29.930446,customer,attaching additional details as requested
+MSG-30221,REQ-9162,2026-05-13T05:21:29.930446,agent,same issue as last time
+MSG-30222,REQ-9163,2026-05-25T01:21:29.930446,customer,attaching additional details as requested
+MSG-30223,REQ-9164,2026-06-26T15:21:29.930446,customer,the Nguyenshire location again
+MSG-30224,REQ-9165,2026-04-25T21:21:29.930446,customer,attaching additional details as requested
+MSG-30225,REQ-9166,2026-07-11T15:21:29.930446,customer,our usual site
+MSG-30226,REQ-9166,2026-07-11T15:21:29.930446,customer,"this is urgent, please help"
+MSG-30227,REQ-9166,2026-07-11T15:21:29.930446,agent,please route to the right team
+MSG-30228,REQ-9167,2026-07-19T07:21:29.930446,customer,checking in on progress for this ticket
+MSG-30229,REQ-9168,2026-06-21T01:21:29.930446,customer,our usual site
+MSG-30230,REQ-9169,2026-06-12T23:21:29.930446,customer,attaching additional details as requested
+MSG-30231,REQ-9170,2026-05-08T03:21:29.930446,customer,"this is urgent, please help"
+MSG-30232,REQ-9170,2026-05-08T03:21:29.930446,agent,please confirm receipt of this request
+MSG-30233,REQ-9170,2026-05-08T03:21:29.930446,customer,attaching additional details as requested
+MSG-30234,REQ-9171,2026-05-24T00:21:29.930446,customer,same issue as last time
+MSG-30235,REQ-9172,2026-06-25T11:21:29.930446,customer,attaching additional details as requested
+MSG-30236,REQ-9173,2026-05-23T01:21:29.930446,customer,please confirm receipt of this request
+MSG-30237,REQ-9174,2026-05-29T12:21:29.930446,customer,please confirm receipt of this request
+MSG-30238,REQ-9174,2026-05-29T12:21:29.930446,customer,please route to the right team
+MSG-30239,REQ-9175,2026-06-07T20:21:29.930446,customer,"this is urgent, please help"
+MSG-30240,REQ-9176,2026-07-02T03:21:29.930446,customer,not sure which account this is under
+MSG-30241,REQ-9177,2026-06-12T06:21:29.930446,customer,requesting an update on the current status
+MSG-30242,REQ-9178,2026-06-25T20:21:29.930446,customer,checking in on progress for this ticket
+MSG-30243,REQ-9179,2026-07-09T11:21:29.930446,customer,"this is urgent, please help"
+MSG-30244,REQ-9180,2026-06-26T11:21:29.930446,customer,please confirm receipt of this request
+MSG-30245,REQ-9181,2026-06-15T13:21:29.930446,customer,attaching additional details as requested
+MSG-30246,REQ-9181,2026-06-15T13:21:29.930446,customer,attaching additional details as requested
+MSG-30247,REQ-9181,2026-06-15T13:21:29.930446,customer,please confirm receipt of this request
+MSG-30248,REQ-9182,2026-05-26T15:21:29.930446,customer,same issue as last time
+MSG-30249,REQ-9183,2026-07-06T10:21:29.930446,customer,our usual site
+MSG-30250,REQ-9184,2026-04-27T13:21:29.930446,customer,requesting an update on the current status
+MSG-30251,REQ-9184,2026-04-27T13:21:29.930446,agent,requesting an update on the current status
+MSG-30252,REQ-9185,2026-06-14T11:21:29.930446,customer,our usual site
+MSG-30253,REQ-9186,2026-06-28T01:21:29.930446,customer,"this is urgent, please help"
+MSG-30254,REQ-9186,2026-06-28T01:21:29.930446,agent,checking in on progress for this ticket
+MSG-30255,REQ-9187,2026-06-05T12:21:29.930446,customer,please route to the right team
+MSG-30256,REQ-9188,2026-05-21T04:21:29.930446,customer,same issue as last time
+MSG-30257,REQ-9189,2026-06-06T12:21:29.930446,customer,our usual site
+MSG-30258,REQ-9190,2026-06-12T06:21:29.930446,customer,requesting an update on the current status
+MSG-30259,REQ-9190,2026-06-12T06:21:29.930446,customer,requesting an update on the current status
+MSG-30260,REQ-9191,2026-07-15T03:21:29.930446,customer,please route to the right team
+MSG-30261,REQ-9192,2026-05-09T22:21:29.930446,customer,the Theresaborough location again
+MSG-30262,REQ-9193,2026-04-28T22:21:29.930446,customer,please confirm receipt of this request
+MSG-30263,REQ-9193,2026-04-28T22:21:29.930446,customer,"this is urgent, please help"
+MSG-30264,REQ-9194,2026-05-13T08:21:29.930446,customer,"this is urgent, please help"
+MSG-30265,REQ-9194,2026-05-13T08:21:29.930446,customer,please confirm receipt of this request
+MSG-30266,REQ-9194,2026-05-13T08:21:29.930446,customer,attaching additional details as requested
+MSG-30267,REQ-9195,2026-07-13T20:21:29.930446,customer,checking in on progress for this ticket
+MSG-30268,REQ-9196,2026-06-15T00:21:29.930446,customer,please confirm receipt of this request
+MSG-30269,REQ-9197,2026-04-24T04:21:29.930446,customer,checking in on progress for this ticket
+MSG-30270,REQ-9198,2026-07-01T11:21:29.930446,customer,"this is urgent, please help"
+MSG-30271,REQ-9199,2026-06-04T00:21:29.930446,customer,the West Ryan location again
+MSG-30272,REQ-9200,2026-05-30T13:21:29.930446,customer,requesting an update on the current status
+MSG-30273,REQ-9200,2026-05-30T13:21:29.930446,customer,checking in on progress for this ticket
+MSG-30274,REQ-9201,2026-06-27T05:21:29.930446,customer,please route to the right team
+MSG-30275,REQ-9202,2026-04-23T03:21:29.930446,customer,"this is urgent, please help"
+MSG-30276,REQ-9203,2026-05-26T15:21:29.930446,customer,please route to the right team
+MSG-30277,REQ-9203,2026-05-26T15:21:29.930446,customer,attaching additional details as requested
+MSG-30278,REQ-9203,2026-05-26T15:21:29.930446,agent,attaching additional details as requested
+MSG-30279,REQ-9204,2026-06-13T16:21:29.930446,customer,"this is urgent, please help"
+MSG-30280,REQ-9204,2026-06-13T16:21:29.930446,customer,our usual site
+MSG-30281,REQ-9204,2026-06-13T16:21:29.930446,customer,checking in on progress for this ticket
+MSG-30282,REQ-9205,2026-05-21T02:21:29.930446,customer,please confirm receipt of this request
+MSG-30283,REQ-9206,2026-06-30T16:21:29.930446,customer,please confirm receipt of this request
+MSG-30284,REQ-9207,2026-06-29T09:21:29.930446,customer,please route to the right team
+MSG-30285,REQ-9208,2026-07-05T12:21:29.930446,customer,please confirm receipt of this request
+MSG-30286,REQ-9209,2026-07-06T10:21:29.930446,customer,attaching additional details as requested
+MSG-30287,REQ-9209,2026-07-06T10:21:29.930446,agent,checking in on progress for this ticket
+MSG-30288,REQ-9210,2026-06-20T13:21:29.930446,customer,please route to the right team
+MSG-30289,REQ-9210,2026-06-20T13:21:29.930446,customer,checking in on progress for this ticket
+MSG-30290,REQ-9211,2026-04-23T18:21:29.930446,customer,our usual site
+MSG-30291,REQ-9211,2026-04-23T18:21:29.930446,customer,the New Jennaborough location again
+MSG-30292,REQ-9212,2026-05-01T10:21:29.930446,customer,requesting an update on the current status
+MSG-30293,REQ-9213,2026-06-19T07:21:29.930446,customer,attaching additional details as requested
+MSG-30294,REQ-9214,2026-06-28T23:21:29.930446,customer,attaching additional details as requested
+MSG-30295,REQ-9215,2026-07-18T18:21:29.930446,customer,attaching additional details as requested
+MSG-30296,REQ-9215,2026-07-18T18:21:29.930446,customer,please confirm receipt of this request
+MSG-30297,REQ-9216,2026-05-28T01:21:29.930446,customer,same issue as last time
+MSG-30298,REQ-9217,2026-04-30T22:21:29.930446,customer,please confirm receipt of this request
+MSG-30299,REQ-9217,2026-04-30T22:21:29.930446,customer,please confirm receipt of this request
+MSG-30300,REQ-9217,2026-04-30T22:21:29.930446,agent,not sure which account this is under
+MSG-30301,REQ-9218,2026-06-13T09:21:29.930446,customer,please confirm receipt of this request
+MSG-30302,REQ-9219,2026-05-22T18:21:29.930446,customer,"this is urgent, please help"
+MSG-30303,REQ-9220,2026-05-31T03:21:29.930446,customer,checking in on progress for this ticket
+MSG-30304,REQ-9220,2026-05-31T03:21:29.930446,customer,please route to the right team
+MSG-30305,REQ-9221,2026-04-29T06:21:29.930446,customer,requesting an update on the current status
+MSG-30306,REQ-9222,2026-05-31T07:21:29.930446,customer,"this is urgent, please help"
+MSG-30307,REQ-9222,2026-05-31T07:21:29.930446,customer,please route to the right team
+MSG-30308,REQ-9223,2026-05-11T09:21:29.930446,customer,please route to the right team
+MSG-30309,REQ-9224,2026-05-24T03:21:29.930446,customer,attaching additional details as requested
+MSG-30310,REQ-9224,2026-05-24T03:21:29.930446,agent,checking in on progress for this ticket
+MSG-30311,REQ-9224,2026-05-24T03:21:29.930446,agent,attaching additional details as requested
+MSG-30312,REQ-9225,2026-04-29T03:21:29.930446,customer,our usual site
+MSG-30313,REQ-9226,2026-07-17T12:21:29.930446,customer,requesting an update on the current status
+MSG-30314,REQ-9227,2026-05-20T01:21:29.930446,customer,our usual site
+MSG-30315,REQ-9227,2026-05-20T01:21:29.930446,agent,checking in on progress for this ticket
+MSG-30316,REQ-9228,2026-06-12T02:21:29.930446,customer,please route to the right team
+MSG-30317,REQ-9229,2026-06-08T11:21:29.930446,customer,requesting an update on the current status
+MSG-30318,REQ-9229,2026-06-08T11:21:29.930446,customer,please route to the right team
+MSG-30319,REQ-9230,2026-05-19T06:21:29.930446,customer,same issue as last time
+MSG-30320,REQ-9230,2026-05-19T06:21:29.930446,agent,please route to the right team
+MSG-30321,REQ-9231,2026-07-02T13:21:29.930446,customer,please route to the right team
+MSG-30322,REQ-9232,2026-07-04T02:21:29.930446,customer,please confirm receipt of this request
+MSG-30323,REQ-9232,2026-07-04T02:21:29.930446,customer,attaching additional details as requested
+MSG-30324,REQ-9233,2026-07-14T18:21:29.930446,customer,"this is urgent, please help"
+MSG-30325,REQ-9233,2026-07-14T18:21:29.930446,customer,please confirm receipt of this request
+MSG-30326,REQ-9234,2026-05-16T12:21:29.930446,customer,same issue as last time
+MSG-30327,REQ-9234,2026-05-16T12:21:29.930446,agent,checking in on progress for this ticket
+MSG-30328,REQ-9235,2026-06-13T23:21:29.930446,customer,please confirm receipt of this request
+MSG-30329,REQ-9236,2026-06-26T09:21:29.930446,customer,the Deborahport location again
+MSG-30330,REQ-9236,2026-06-26T09:21:29.930446,agent,not sure which account this is under
+MSG-30331,REQ-9236,2026-06-26T09:21:29.930446,agent,requesting an update on the current status
+MSG-30332,REQ-9237,2026-04-23T19:21:29.930446,customer,attaching additional details as requested
+MSG-30333,REQ-9238,2026-05-14T22:21:29.930446,customer,"this is urgent, please help"
+MSG-30334,REQ-9239,2026-05-27T07:21:29.930446,customer,"this is urgent, please help"
+MSG-30335,REQ-9240,2026-07-15T15:21:29.930446,customer,please confirm receipt of this request
+MSG-30336,REQ-9241,2026-04-30T15:21:29.930446,customer,the New Danielleshire location again
+MSG-30337,REQ-9242,2026-06-28T20:21:29.930446,customer,please route to the right team
+MSG-30338,REQ-9243,2026-07-19T03:21:29.930446,customer,checking in on progress for this ticket
+MSG-30339,REQ-9244,2026-05-11T17:21:29.930446,customer,not sure which account this is under
+MSG-30340,REQ-9244,2026-05-11T17:21:29.930446,agent,please confirm receipt of this request
+MSG-30341,REQ-9244,2026-05-11T17:21:29.930446,customer,please route to the right team
+MSG-30342,REQ-9245,2026-07-04T07:21:29.930446,customer,checking in on progress for this ticket
+MSG-30343,REQ-9245,2026-07-04T07:21:29.930446,agent,requesting an update on the current status
+MSG-30344,REQ-9245,2026-07-04T07:21:29.930446,customer,attaching additional details as requested
+MSG-30345,REQ-9246,2026-06-26T18:21:29.930446,customer,requesting an update on the current status
+MSG-30346,REQ-9246,2026-06-26T18:21:29.930446,customer,please confirm receipt of this request
+MSG-30347,REQ-9247,2026-07-08T07:21:29.930446,customer,"this is urgent, please help"
+MSG-30348,REQ-9248,2026-07-02T07:21:29.930446,customer,please confirm receipt of this request
+MSG-30349,REQ-9249,2026-05-24T17:21:29.930446,customer,same issue as last time
+MSG-30350,REQ-9250,2026-06-02T06:21:29.930446,customer,please route to the right team
+MSG-30351,REQ-9251,2026-05-05T23:21:29.930446,customer,checking in on progress for this ticket
+MSG-30352,REQ-9252,2026-04-25T21:21:29.930446,customer,"this is urgent, please help"
+MSG-30353,REQ-9253,2026-06-14T07:21:29.930446,customer,not sure which account this is under
+MSG-30354,REQ-9254,2026-07-19T07:21:29.930446,customer,attaching additional details as requested
+MSG-30355,REQ-9255,2026-06-17T03:21:29.930446,customer,please confirm receipt of this request
+MSG-30356,REQ-9255,2026-06-17T03:21:29.930446,customer,please confirm receipt of this request
+MSG-30357,REQ-9256,2026-07-08T14:21:29.930446,customer,requesting an update on the current status
+MSG-30358,REQ-9257,2026-06-04T09:21:29.930446,customer,"this is urgent, please help"
+MSG-30359,REQ-9257,2026-06-04T09:21:29.930446,customer,attaching additional details as requested
+MSG-30360,REQ-9258,2026-06-23T05:21:29.930446,customer,please route to the right team
+MSG-30361,REQ-9259,2026-06-03T07:21:29.930446,customer,please route to the right team
+MSG-30362,REQ-9260,2026-07-19T12:21:29.930446,customer,checking in on progress for this ticket
+MSG-30363,REQ-9261,2026-07-19T21:21:29.930446,customer,requesting an update on the current status
+MSG-30364,REQ-9262,2026-05-23T03:21:29.930446,customer,attaching additional details as requested
+MSG-30365,REQ-9263,2026-07-06T07:21:29.930446,customer,requesting an update on the current status
+MSG-30366,REQ-9263,2026-07-06T07:21:29.930446,agent,please confirm receipt of this request
+MSG-30367,REQ-9264,2026-05-02T22:21:29.930446,customer,attaching additional details as requested
+MSG-30368,REQ-9264,2026-05-02T22:21:29.930446,customer,requesting an update on the current status
+MSG-30369,REQ-9265,2026-07-04T15:21:29.930446,customer,"this is urgent, please help"
+MSG-30370,REQ-9266,2026-05-05T03:21:29.930446,customer,attaching additional details as requested
+MSG-30371,REQ-9266,2026-05-05T03:21:29.930446,agent,requesting an update on the current status
+MSG-30372,REQ-9267,2026-06-05T19:21:29.930446,customer,"this is urgent, please help"
+MSG-30373,REQ-9268,2026-05-11T06:21:29.930446,customer,please route to the right team
+MSG-30374,REQ-9269,2026-05-05T09:21:29.930446,customer,checking in on progress for this ticket
+MSG-30375,REQ-9270,2026-04-25T05:21:29.930446,customer,same issue as last time
+MSG-30376,REQ-9271,2026-07-02T00:21:29.930446,customer,"this is urgent, please help"
+MSG-30377,REQ-9272,2026-05-16T15:21:29.930446,customer,attaching additional details as requested
+MSG-30378,REQ-9272,2026-05-16T15:21:29.930446,agent,requesting an update on the current status
+MSG-30379,REQ-9273,2026-06-10T19:21:29.930446,customer,requesting an update on the current status
+MSG-30380,REQ-9273,2026-06-10T19:21:29.930446,agent,requesting an update on the current status
+MSG-30381,REQ-9274,2026-06-30T00:21:29.930446,customer,checking in on progress for this ticket
+MSG-30382,REQ-9274,2026-06-30T00:21:29.930446,customer,checking in on progress for this ticket
+MSG-30383,REQ-9275,2026-07-08T07:21:29.930446,customer,please confirm receipt of this request
+MSG-30384,REQ-9276,2026-07-10T13:21:29.930446,customer,requesting an update on the current status
+MSG-30385,REQ-9276,2026-07-10T13:21:29.930446,customer,"this is urgent, please help"
+MSG-30386,REQ-9276,2026-07-10T13:21:29.930446,agent,attaching additional details as requested
+MSG-30387,REQ-9277,2026-06-09T17:21:29.930446,customer,same issue as last time
+MSG-30388,REQ-9277,2026-06-09T17:21:29.930446,customer,"this is urgent, please help"
+MSG-30389,REQ-9278,2026-05-16T10:21:29.930446,customer,not sure which account this is under
+MSG-30390,REQ-9279,2026-05-28T23:21:29.930446,customer,requesting an update on the current status
+MSG-30391,REQ-9279,2026-05-28T23:21:29.930446,customer,requesting an update on the current status
+MSG-30392,REQ-9280,2026-05-17T07:21:29.930446,customer,requesting an update on the current status
+MSG-30393,REQ-9281,2026-06-24T00:21:29.930446,customer,checking in on progress for this ticket
+MSG-30394,REQ-9282,2026-05-21T12:21:29.930446,customer,please route to the right team
+MSG-30395,REQ-9283,2026-07-04T22:21:29.930446,customer,please confirm receipt of this request
+MSG-30396,REQ-9283,2026-07-04T22:21:29.930446,agent,"this is urgent, please help"
+MSG-30397,REQ-9284,2026-06-15T22:21:29.930446,customer,checking in on progress for this ticket
+MSG-30398,REQ-9284,2026-06-15T22:21:29.930446,customer,the North Dustinview location again
+MSG-30399,REQ-9285,2026-06-19T03:21:29.930446,customer,"this is urgent, please help"
+MSG-30400,REQ-9286,2026-07-07T17:21:29.930446,customer,"this is urgent, please help"
+MSG-30401,REQ-9287,2026-04-30T13:21:29.930446,customer,the Port Belindatown location again
+MSG-30402,REQ-9288,2026-05-30T13:21:29.930446,customer,the Lake James location again
+MSG-30403,REQ-9289,2026-07-20T23:21:29.930446,customer,attaching additional details as requested
+MSG-30404,REQ-9290,2026-07-05T15:21:29.930446,customer,same issue as last time
+MSG-30405,REQ-9291,2026-05-28T17:21:29.930446,customer,not sure which account this is under
+MSG-30406,REQ-9292,2026-06-20T15:21:29.930446,customer,"this is urgent, please help"
+MSG-30407,REQ-9293,2026-05-20T10:21:29.930446,customer,attaching additional details as requested
+MSG-30408,REQ-9294,2026-06-05T16:21:29.930446,customer,please confirm receipt of this request
+MSG-30409,REQ-9295,2026-05-13T09:21:29.930446,customer,"this is urgent, please help"
+MSG-30410,REQ-9295,2026-05-13T09:21:29.930446,customer,not sure which account this is under
+MSG-30411,REQ-9296,2026-05-13T03:21:29.930446,customer,please route to the right team
+MSG-30412,REQ-9297,2026-07-12T04:21:29.930446,customer,please route to the right team
+MSG-30413,REQ-9298,2026-04-23T01:21:29.930446,customer,attaching additional details as requested
+MSG-30414,REQ-9299,2026-07-21T05:21:29.930446,customer,"this is urgent, please help"
+MSG-30415,REQ-9300,2026-05-22T07:21:29.930446,customer,please confirm receipt of this request
+MSG-30416,REQ-9301,2026-05-10T15:21:29.930446,customer,checking in on progress for this ticket
+MSG-30417,REQ-9302,2026-06-18T06:21:29.930446,customer,not sure which account this is under
+MSG-30418,REQ-9303,2026-05-19T21:21:29.930446,customer,please confirm receipt of this request
+MSG-30419,REQ-9304,2026-05-10T02:21:29.930446,customer,"this is urgent, please help"
+MSG-30420,REQ-9305,2026-07-19T19:21:29.930446,customer,same issue as last time
+MSG-30421,REQ-9306,2026-06-12T04:21:29.930446,customer,checking in on progress for this ticket
+MSG-30422,REQ-9307,2026-07-07T21:21:29.930446,customer,attaching additional details as requested
+MSG-30423,REQ-9308,2026-06-08T12:21:29.930446,customer,please confirm receipt of this request
+MSG-30424,REQ-9309,2026-04-24T03:21:29.930446,customer,checking in on progress for this ticket
+MSG-30425,REQ-9309,2026-04-24T03:21:29.930446,agent,please route to the right team
+MSG-30426,REQ-9309,2026-04-24T03:21:29.930446,agent,attaching additional details as requested
+MSG-30427,REQ-9310,2026-06-16T17:21:29.930446,customer,please route to the right team
+MSG-30428,REQ-9311,2026-05-31T21:21:29.930446,customer,please route to the right team
+MSG-30429,REQ-9312,2026-07-07T15:21:29.930446,customer,"this is urgent, please help"
+MSG-30430,REQ-9313,2026-05-22T20:21:29.930446,customer,requesting an update on the current status
+MSG-30431,REQ-9314,2026-07-17T18:21:29.930446,customer,not sure which account this is under
+MSG-30432,REQ-9314,2026-07-17T18:21:29.930446,agent,same issue as last time
+MSG-30433,REQ-9315,2026-05-13T10:21:29.930446,customer,requesting an update on the current status
+MSG-30434,REQ-9316,2026-04-26T05:21:29.930446,customer,"this is urgent, please help"
+MSG-30435,REQ-9317,2026-06-25T09:21:29.930446,customer,requesting an update on the current status
+MSG-30436,REQ-9317,2026-06-25T09:21:29.930446,customer,please route to the right team
+MSG-30437,REQ-9317,2026-06-25T09:21:29.930446,agent,checking in on progress for this ticket
+MSG-30438,REQ-9318,2026-05-24T22:21:29.930446,customer,please confirm receipt of this request
+MSG-30439,REQ-9319,2026-05-23T20:21:29.930446,customer,"this is urgent, please help"
+MSG-30440,REQ-9320,2026-05-21T05:21:29.930446,customer,attaching additional details as requested
+MSG-30441,REQ-9320,2026-05-21T05:21:29.930446,customer,checking in on progress for this ticket
+MSG-30442,REQ-9321,2026-06-26T16:21:29.930446,customer,"this is urgent, please help"
+MSG-30443,REQ-9322,2026-05-29T04:21:29.930446,customer,the New Donna location again
+MSG-30444,REQ-9323,2026-07-11T02:21:29.930446,customer,requesting an update on the current status
+MSG-30445,REQ-9324,2026-05-11T19:21:29.930446,customer,checking in on progress for this ticket
+MSG-30446,REQ-9325,2026-07-16T07:21:29.930446,customer,requesting an update on the current status
+MSG-30447,REQ-9326,2026-06-15T10:21:29.930446,customer,attaching additional details as requested
+MSG-30448,REQ-9327,2026-06-20T18:21:29.930446,customer,attaching additional details as requested
+MSG-30449,REQ-9328,2026-06-17T16:21:29.930446,customer,please route to the right team
+MSG-30450,REQ-9329,2026-06-02T09:21:29.930446,customer,not sure which account this is under
+MSG-30451,REQ-9330,2026-05-06T00:21:29.930446,customer,attaching additional details as requested
+MSG-30452,REQ-9330,2026-05-06T00:21:29.930446,customer,our usual site
+MSG-30453,REQ-9331,2026-06-19T04:21:29.930446,customer,please confirm receipt of this request
+MSG-30454,REQ-9332,2026-05-20T05:21:29.930446,customer,attaching additional details as requested
+MSG-30455,REQ-9332,2026-05-20T05:21:29.930446,customer,please confirm receipt of this request
+MSG-30456,REQ-9333,2026-07-18T04:21:29.930446,customer,attaching additional details as requested
+MSG-30457,REQ-9334,2026-05-05T09:21:29.930446,customer,attaching additional details as requested
+MSG-30458,REQ-9334,2026-05-05T09:21:29.930446,agent,attaching additional details as requested
+MSG-30459,REQ-9335,2026-06-13T06:21:29.930446,customer,checking in on progress for this ticket
+MSG-30460,REQ-9336,2026-05-18T15:21:29.930446,customer,requesting an update on the current status
+MSG-30461,REQ-9337,2026-04-29T00:21:29.930446,customer,please confirm receipt of this request
+MSG-30462,REQ-9338,2026-05-20T00:21:29.930446,customer,"this is urgent, please help"
+MSG-30463,REQ-9338,2026-05-20T00:21:29.930446,customer,requesting an update on the current status
+MSG-30464,REQ-9339,2026-07-14T04:21:29.930446,customer,requesting an update on the current status
+MSG-30465,REQ-9340,2026-05-18T15:21:29.930446,customer,requesting an update on the current status
+MSG-30466,REQ-9341,2026-06-23T12:21:29.930446,customer,checking in on progress for this ticket
+MSG-30467,REQ-9342,2026-05-27T00:21:29.930446,customer,same issue as last time
+MSG-30468,REQ-9343,2026-06-29T06:21:29.930446,customer,please route to the right team
+MSG-30469,REQ-9344,2026-05-27T12:21:29.930446,customer,the Wendyfurt location again
+MSG-30470,REQ-9344,2026-05-27T12:21:29.930446,customer,checking in on progress for this ticket
+MSG-30471,REQ-9344,2026-05-27T12:21:29.930446,agent,"this is urgent, please help"
+MSG-30472,REQ-9345,2026-06-07T00:21:29.930446,customer,checking in on progress for this ticket
+MSG-30473,REQ-9346,2026-07-22T17:21:29.930446,customer,checking in on progress for this ticket
+MSG-30474,REQ-9346,2026-07-22T17:21:29.930446,agent,the Lake Madisonhaven location again
+MSG-30475,REQ-9346,2026-07-22T17:21:29.930446,customer,not sure which account this is under
+MSG-30476,REQ-9347,2026-07-01T04:21:29.930446,customer,checking in on progress for this ticket
+MSG-30477,REQ-9348,2026-06-29T10:21:29.930446,customer,checking in on progress for this ticket
+MSG-30478,REQ-9348,2026-06-29T10:21:29.930446,customer,please confirm receipt of this request
+MSG-30479,REQ-9349,2026-06-02T20:21:29.930446,customer,please confirm receipt of this request
+MSG-30480,REQ-9349,2026-06-02T20:21:29.930446,agent,checking in on progress for this ticket
+MSG-30481,REQ-9350,2026-07-22T16:21:29.930446,customer,our usual site
+MSG-30482,REQ-9351,2026-07-13T10:21:29.930446,customer,please route to the right team
+MSG-30483,REQ-9351,2026-07-13T10:21:29.930446,agent,please confirm receipt of this request
+MSG-30484,REQ-9351,2026-07-13T10:21:29.930446,agent,please confirm receipt of this request
+MSG-30485,REQ-9352,2026-05-21T16:21:29.930446,customer,requesting an update on the current status
+MSG-30486,REQ-9353,2026-04-23T17:21:29.930446,customer,our usual site
+MSG-30487,REQ-9354,2026-06-24T23:21:29.930446,customer,attaching additional details as requested
+MSG-30488,REQ-9355,2026-07-22T16:21:29.930446,customer,attaching additional details as requested
+MSG-30489,REQ-9355,2026-07-22T16:21:29.930446,customer,attaching additional details as requested
+MSG-30490,REQ-9356,2026-06-06T03:21:29.930446,customer,checking in on progress for this ticket
+MSG-30491,REQ-9357,2026-05-14T08:21:29.930446,customer,requesting an update on the current status
+MSG-30492,REQ-9358,2026-07-05T15:21:29.930446,customer,attaching additional details as requested
+MSG-30493,REQ-9359,2026-05-29T19:21:29.930446,customer,"this is urgent, please help"
+MSG-30494,REQ-9360,2026-07-01T21:21:29.930446,customer,attaching additional details as requested
+MSG-30495,REQ-9361,2026-05-12T20:21:29.930446,customer,not sure which account this is under
+MSG-30496,REQ-9362,2026-07-16T04:21:29.930446,customer,attaching additional details as requested
+MSG-30497,REQ-9363,2026-05-11T20:21:29.930446,customer,"this is urgent, please help"
+MSG-30498,REQ-9364,2026-05-04T19:21:29.930446,customer,the Hahnberg location again
+MSG-30499,REQ-9365,2026-06-22T10:21:29.930446,customer,please route to the right team
+MSG-30500,REQ-9365,2026-06-22T10:21:29.930446,agent,checking in on progress for this ticket
+MSG-30501,REQ-9365,2026-06-22T10:21:29.930446,agent,requesting an update on the current status
+MSG-30502,REQ-9366,2026-06-09T00:21:29.930446,customer,please route to the right team
+MSG-30503,REQ-9367,2026-07-03T20:21:29.930446,customer,"this is urgent, please help"
+MSG-30504,REQ-9367,2026-07-03T20:21:29.930446,agent,"this is urgent, please help"
+MSG-30505,REQ-9368,2026-07-01T20:21:29.930446,customer,checking in on progress for this ticket
+MSG-30506,REQ-9369,2026-07-05T02:21:29.930446,customer,requesting an update on the current status
+MSG-30507,REQ-9370,2026-05-08T09:21:29.930446,customer,same issue as last time
+MSG-30508,REQ-9371,2026-05-03T16:21:29.930446,customer,please route to the right team
+MSG-30509,REQ-9372,2026-05-04T07:21:29.930446,customer,requesting an update on the current status
+MSG-30510,REQ-9373,2026-07-21T14:21:29.930446,customer,our usual site
+MSG-30511,REQ-9374,2026-05-06T13:21:29.930446,customer,please route to the right team
+MSG-30512,REQ-9374,2026-05-06T13:21:29.930446,customer,requesting an update on the current status
+MSG-30513,REQ-9374,2026-05-06T13:21:29.930446,customer,please route to the right team
+MSG-30514,REQ-9375,2026-05-26T07:21:29.930446,customer,checking in on progress for this ticket
+MSG-30515,REQ-9375,2026-05-26T07:21:29.930446,customer,please route to the right team
+MSG-30516,REQ-9376,2026-04-27T07:21:29.930446,customer,checking in on progress for this ticket
+MSG-30517,REQ-9377,2026-06-08T19:21:29.930446,customer,please route to the right team
+MSG-30518,REQ-9377,2026-06-08T19:21:29.930446,agent,checking in on progress for this ticket
+MSG-30519,REQ-9378,2026-05-10T04:21:29.930446,customer,same issue as last time
+MSG-30520,REQ-9379,2026-05-17T09:21:29.930446,customer,requesting an update on the current status
+MSG-30521,REQ-9380,2026-06-27T00:21:29.930446,customer,please confirm receipt of this request
+MSG-30522,REQ-9381,2026-05-15T01:21:29.930446,customer,please confirm receipt of this request
+MSG-30523,REQ-9382,2026-07-22T01:21:29.930446,customer,not sure which account this is under
+MSG-30524,REQ-9383,2026-05-23T06:21:29.930446,customer,attaching additional details as requested
+MSG-30525,REQ-9384,2026-06-06T00:21:29.930446,customer,attaching additional details as requested
+MSG-30526,REQ-9385,2026-06-10T20:21:29.930446,customer,same issue as last time
+MSG-30527,REQ-9385,2026-06-10T20:21:29.930446,agent,the Lake Darlenemouth location again
+MSG-30528,REQ-9386,2026-07-18T01:21:29.930446,customer,please route to the right team
+MSG-30529,REQ-9387,2026-07-14T00:21:29.930446,customer,please route to the right team
+MSG-30530,REQ-9388,2026-06-16T07:21:29.930446,customer,the East Johnberg location again
+MSG-30531,REQ-9389,2026-07-05T22:21:29.930446,customer,"this is urgent, please help"
+MSG-30532,REQ-9389,2026-07-05T22:21:29.930446,agent,attaching additional details as requested
+MSG-30533,REQ-9389,2026-07-05T22:21:29.930446,customer,please route to the right team
+MSG-30534,REQ-9390,2026-05-31T16:21:29.930446,customer,not sure which account this is under
+MSG-30535,REQ-9391,2026-05-26T15:21:29.930446,customer,checking in on progress for this ticket
+MSG-30536,REQ-9392,2026-04-30T14:21:29.930446,customer,requesting an update on the current status
+MSG-30537,REQ-9393,2026-05-30T03:21:29.930446,customer,requesting an update on the current status
+MSG-30538,REQ-9394,2026-06-05T18:21:29.930446,customer,checking in on progress for this ticket
+MSG-30539,REQ-9395,2026-06-26T04:21:29.930446,customer,checking in on progress for this ticket
+MSG-30540,REQ-9396,2026-06-21T23:21:29.930446,customer,same issue as last time
+MSG-30541,REQ-9397,2026-07-14T21:21:29.930446,customer,checking in on progress for this ticket
+MSG-30542,REQ-9397,2026-07-14T21:21:29.930446,agent,requesting an update on the current status
+MSG-30543,REQ-9397,2026-07-14T21:21:29.930446,agent,please route to the right team
+MSG-30544,REQ-9398,2026-06-09T03:21:29.930446,customer,our usual site
+MSG-30545,REQ-9398,2026-06-09T03:21:29.930446,agent,our usual site
+MSG-30546,REQ-9399,2026-06-22T01:21:29.930446,customer,please route to the right team
+MSG-30547,REQ-9400,2026-05-10T01:21:29.930446,customer,attaching additional details as requested
+MSG-30548,REQ-9401,2026-06-24T05:21:29.930446,customer,the Port Justin location again
+MSG-30549,REQ-9401,2026-06-24T05:21:29.930446,agent,same issue as last time
+MSG-30550,REQ-9401,2026-06-24T05:21:29.930446,customer,not sure which account this is under
+MSG-30551,REQ-9402,2026-05-19T00:21:29.930446,customer,requesting an update on the current status
+MSG-30552,REQ-9402,2026-05-19T00:21:29.930446,agent,our usual site
+MSG-30553,REQ-9403,2026-07-13T08:21:29.930446,customer,"this is urgent, please help"
+MSG-30554,REQ-9404,2026-04-24T05:21:29.930446,customer,please confirm receipt of this request
+MSG-30555,REQ-9405,2026-05-21T17:21:29.930446,customer,checking in on progress for this ticket
+MSG-30556,REQ-9406,2026-04-30T20:21:29.930446,customer,our usual site
+MSG-30557,REQ-9406,2026-04-30T20:21:29.930446,customer,requesting an update on the current status
+MSG-30558,REQ-9407,2026-06-17T16:21:29.930446,customer,"this is urgent, please help"
+MSG-30559,REQ-9408,2026-04-25T02:21:29.930446,customer,attaching additional details as requested
+MSG-30560,REQ-9409,2026-05-08T06:21:29.930446,customer,please route to the right team
+MSG-30561,REQ-9410,2026-07-07T20:21:29.930446,customer,please route to the right team
+MSG-30562,REQ-9411,2026-06-09T22:21:29.930446,customer,our usual site
+MSG-30563,REQ-9412,2026-07-15T22:21:29.930446,customer,checking in on progress for this ticket
+MSG-30564,REQ-9412,2026-07-15T22:21:29.930446,customer,the Conradmouth location again
+MSG-30565,REQ-9413,2026-06-27T18:21:29.930446,customer,the North Logan location again
+MSG-30566,REQ-9413,2026-06-27T18:21:29.930446,customer,attaching additional details as requested
+MSG-30567,REQ-9414,2026-05-26T11:21:29.930446,customer,same issue as last time
+MSG-30568,REQ-9414,2026-05-26T11:21:29.930446,agent,please route to the right team
+MSG-30569,REQ-9414,2026-05-26T11:21:29.930446,agent,requesting an update on the current status
+MSG-30570,REQ-9415,2026-07-20T10:21:29.930446,customer,same issue as last time
+MSG-30571,REQ-9416,2026-05-11T21:21:29.930446,customer,checking in on progress for this ticket
+MSG-30572,REQ-9416,2026-05-11T21:21:29.930446,customer,attaching additional details as requested
+MSG-30573,REQ-9417,2026-07-14T02:21:29.930446,customer,"this is urgent, please help"
+MSG-30574,REQ-9418,2026-04-28T04:21:29.930446,customer,please confirm receipt of this request
+MSG-30575,REQ-9419,2026-04-23T23:21:29.930446,customer,our usual site
+MSG-30576,REQ-9420,2026-06-09T05:21:29.930446,customer,requesting an update on the current status
+MSG-30577,REQ-9420,2026-06-09T05:21:29.930446,agent,checking in on progress for this ticket
+MSG-30578,REQ-9421,2026-07-20T10:21:29.930446,customer,please confirm receipt of this request
+MSG-30579,REQ-9422,2026-05-12T22:21:29.930446,customer,requesting an update on the current status
+MSG-30580,REQ-9423,2026-06-07T14:21:29.930446,customer,"this is urgent, please help"
+MSG-30581,REQ-9424,2026-06-17T20:21:29.930446,customer,please route to the right team
+MSG-30582,REQ-9425,2026-07-17T05:21:29.930446,customer,please confirm receipt of this request
+MSG-30583,REQ-9426,2026-05-24T10:21:29.930446,customer,not sure which account this is under
+MSG-30584,REQ-9427,2026-04-28T19:21:29.930446,customer,same issue as last time
+MSG-30585,REQ-9428,2026-05-02T10:21:29.930446,customer,please confirm receipt of this request
+MSG-30586,REQ-9429,2026-06-13T02:21:29.930446,customer,attaching additional details as requested
+MSG-30587,REQ-9430,2026-06-19T05:21:29.930446,customer,"this is urgent, please help"
+MSG-30588,REQ-9431,2026-04-27T12:21:29.930446,customer,attaching additional details as requested
+MSG-30589,REQ-9432,2026-07-15T16:21:29.930446,customer,our usual site
+MSG-30590,REQ-9433,2026-06-04T12:21:29.930446,customer,checking in on progress for this ticket
+MSG-30591,REQ-9433,2026-06-04T12:21:29.930446,agent,please route to the right team
+MSG-30592,REQ-9434,2026-05-06T22:21:29.930446,customer,our usual site
+MSG-30593,REQ-9435,2026-05-30T12:21:29.930446,customer,please confirm receipt of this request
+MSG-30594,REQ-9436,2026-05-06T03:21:29.930446,customer,attaching additional details as requested
+MSG-30595,REQ-9437,2026-06-04T22:21:29.930446,customer,not sure which account this is under
+MSG-30596,REQ-9438,2026-06-20T16:21:29.930446,customer,attaching additional details as requested
+MSG-30597,REQ-9439,2026-07-02T08:21:29.930446,customer,attaching additional details as requested
+MSG-30598,REQ-9440,2026-05-08T22:21:29.930446,customer,checking in on progress for this ticket
+MSG-30599,REQ-9440,2026-05-08T22:21:29.930446,customer,please confirm receipt of this request
+MSG-30600,REQ-9441,2026-05-24T03:21:29.930446,customer,our usual site
+MSG-30601,REQ-9442,2026-07-09T17:21:29.930446,customer,attaching additional details as requested
+MSG-30602,REQ-9443,2026-05-18T01:21:29.930446,customer,checking in on progress for this ticket
+MSG-30603,REQ-9444,2026-06-26T12:21:29.930446,customer,please route to the right team
+MSG-30604,REQ-9445,2026-07-18T18:21:29.930446,customer,"this is urgent, please help"
+MSG-30605,REQ-9445,2026-07-18T18:21:29.930446,customer,please confirm receipt of this request
+MSG-30606,REQ-9445,2026-07-18T18:21:29.930446,agent,"this is urgent, please help"
+MSG-30607,REQ-9446,2026-04-26T07:21:29.930446,customer,attaching additional details as requested
+MSG-30608,REQ-9446,2026-04-26T07:21:29.930446,customer,checking in on progress for this ticket
+MSG-30609,REQ-9447,2026-05-10T20:21:29.930446,customer,please confirm receipt of this request
+MSG-30610,REQ-9447,2026-05-10T20:21:29.930446,customer,attaching additional details as requested
+MSG-30611,REQ-9448,2026-05-06T14:21:29.930446,customer,please confirm receipt of this request
+MSG-30612,REQ-9448,2026-05-06T14:21:29.930446,agent,requesting an update on the current status
+MSG-30613,REQ-9449,2026-07-20T16:21:29.930446,customer,not sure which account this is under
+MSG-30614,REQ-9449,2026-07-20T16:21:29.930446,customer,"this is urgent, please help"
+MSG-30615,REQ-9449,2026-07-20T16:21:29.930446,agent,attaching additional details as requested
+MSG-30616,REQ-9450,2026-04-24T18:21:29.930446,customer,requesting an update on the current status
+MSG-30617,REQ-9450,2026-04-24T18:21:29.930446,customer,please confirm receipt of this request
+MSG-30618,REQ-9451,2026-05-17T04:21:29.930446,customer,not sure which account this is under
+MSG-30619,REQ-9452,2026-04-28T08:21:29.930446,customer,the Port Wesleyville location again
+MSG-30620,REQ-9452,2026-04-28T08:21:29.930446,customer,requesting an update on the current status
+MSG-30621,REQ-9452,2026-04-28T08:21:29.930446,customer,checking in on progress for this ticket
+MSG-30622,REQ-9453,2026-06-21T17:21:29.930446,customer,please route to the right team
+MSG-30623,REQ-9453,2026-06-21T17:21:29.930446,agent,attaching additional details as requested
+MSG-30624,REQ-9454,2026-06-24T13:21:29.930446,customer,attaching additional details as requested
+MSG-30625,REQ-9454,2026-06-24T13:21:29.930446,agent,checking in on progress for this ticket
+MSG-30626,REQ-9455,2026-06-27T21:21:29.930446,customer,same issue as last time
+MSG-30627,REQ-9455,2026-06-27T21:21:29.930446,agent,please route to the right team
+MSG-30628,REQ-9456,2026-06-06T02:21:29.930446,customer,checking in on progress for this ticket
+MSG-30629,REQ-9457,2026-07-03T15:21:29.930446,customer,"this is urgent, please help"
+MSG-30630,REQ-9458,2026-04-28T16:21:29.930446,customer,requesting an update on the current status
+MSG-30631,REQ-9458,2026-04-28T16:21:29.930446,customer,checking in on progress for this ticket
+MSG-30632,REQ-9459,2026-06-27T11:21:29.930446,customer,checking in on progress for this ticket
+MSG-30633,REQ-9460,2026-05-05T00:21:29.930446,customer,the Port Allenborough location again
+MSG-30634,REQ-9460,2026-05-05T00:21:29.930446,agent,requesting an update on the current status
+MSG-30635,REQ-9461,2026-05-06T01:21:29.930446,customer,please route to the right team
+MSG-30636,REQ-9462,2026-06-03T20:21:29.930446,customer,please confirm receipt of this request
+MSG-30637,REQ-9463,2026-05-26T08:21:29.930446,customer,"this is urgent, please help"
+MSG-30638,REQ-9464,2026-06-29T19:21:29.930446,customer,"this is urgent, please help"
+MSG-30639,REQ-9465,2026-06-07T11:21:29.930446,customer,please route to the right team
+MSG-30640,REQ-9465,2026-06-07T11:21:29.930446,agent,checking in on progress for this ticket
+MSG-30641,REQ-9466,2026-07-15T19:21:29.930446,customer,attaching additional details as requested
+MSG-30642,REQ-9466,2026-07-15T19:21:29.930446,agent,requesting an update on the current status
+MSG-30643,REQ-9467,2026-07-12T23:21:29.930446,customer,"this is urgent, please help"
+MSG-30644,REQ-9468,2026-05-07T20:21:29.930446,customer,"this is urgent, please help"
+MSG-30645,REQ-9468,2026-05-07T20:21:29.930446,agent,"this is urgent, please help"
+MSG-30646,REQ-9469,2026-06-06T01:21:29.930446,customer,please route to the right team
+MSG-30647,REQ-9470,2026-05-16T22:21:29.930446,customer,requesting an update on the current status
+MSG-30648,REQ-9470,2026-05-16T22:21:29.930446,customer,attaching additional details as requested
+MSG-30649,REQ-9470,2026-05-16T22:21:29.930446,agent,our usual site
+MSG-30650,REQ-9471,2026-05-30T16:21:29.930446,customer,our usual site
+MSG-30651,REQ-9471,2026-05-30T16:21:29.930446,customer,please route to the right team
+MSG-30652,REQ-9471,2026-05-30T16:21:29.930446,customer,please confirm receipt of this request
+MSG-30653,REQ-9472,2026-05-09T16:21:29.930446,customer,"this is urgent, please help"
+MSG-30654,REQ-9473,2026-06-19T05:21:29.930446,customer,attaching additional details as requested
+MSG-30655,REQ-9473,2026-06-19T05:21:29.930446,customer,please route to the right team
+MSG-30656,REQ-9473,2026-06-19T05:21:29.930446,customer,requesting an update on the current status
+MSG-30657,REQ-9474,2026-06-02T08:21:29.930446,customer,"this is urgent, please help"
+MSG-30658,REQ-9474,2026-06-02T08:21:29.930446,agent,attaching additional details as requested
+MSG-30659,REQ-9475,2026-05-10T16:21:29.930446,customer,attaching additional details as requested
+MSG-30660,REQ-9476,2026-06-24T12:21:29.930446,customer,"this is urgent, please help"
+MSG-30661,REQ-9477,2026-07-11T21:21:29.930446,customer,please confirm receipt of this request
+MSG-30662,REQ-9478,2026-07-07T01:21:29.930446,customer,checking in on progress for this ticket
+MSG-30663,REQ-9478,2026-07-07T01:21:29.930446,agent,checking in on progress for this ticket
+MSG-30664,REQ-9479,2026-06-08T07:21:29.930446,customer,the North Michaelview location again
+MSG-30665,REQ-9479,2026-06-08T07:21:29.930446,customer,please confirm receipt of this request
+MSG-30666,REQ-9480,2026-06-26T21:21:29.930446,customer,please confirm receipt of this request
+MSG-30667,REQ-9480,2026-06-26T21:21:29.930446,customer,please route to the right team
+MSG-30668,REQ-9481,2026-06-19T00:21:29.930446,customer,the South Jonathan location again
+MSG-30669,REQ-9482,2026-06-24T02:21:29.930446,customer,checking in on progress for this ticket
+MSG-30670,REQ-9483,2026-06-11T10:21:29.930446,customer,requesting an update on the current status
+MSG-30671,REQ-9484,2026-05-26T13:21:29.930446,customer,please confirm receipt of this request
+MSG-30672,REQ-9485,2026-06-28T03:21:29.930446,customer,please confirm receipt of this request
+MSG-30673,REQ-9486,2026-07-08T19:21:29.930446,customer,same issue as last time
+MSG-30674,REQ-9487,2026-05-19T23:21:29.930446,customer,please confirm receipt of this request
+MSG-30675,REQ-9488,2026-05-07T10:21:29.930446,customer,please confirm receipt of this request
+MSG-30676,REQ-9488,2026-05-07T10:21:29.930446,agent,the Jeanhaven location again
+MSG-30677,REQ-9488,2026-05-07T10:21:29.930446,customer,checking in on progress for this ticket
+MSG-30678,REQ-9489,2026-04-27T23:21:29.930446,customer,attaching additional details as requested
+MSG-30679,REQ-9489,2026-04-27T23:21:29.930446,agent,requesting an update on the current status
+MSG-30680,REQ-9490,2026-05-10T20:21:29.930446,customer,same issue as last time
+MSG-30681,REQ-9490,2026-05-10T20:21:29.930446,customer,attaching additional details as requested
+MSG-30682,REQ-9490,2026-05-10T20:21:29.930446,agent,requesting an update on the current status
+MSG-30683,REQ-9491,2026-07-16T04:21:29.930446,customer,"this is urgent, please help"
+MSG-30684,REQ-9492,2026-06-14T14:21:29.930446,customer,checking in on progress for this ticket
+MSG-30685,REQ-9493,2026-06-20T14:21:29.930446,customer,not sure which account this is under
+MSG-30686,REQ-9494,2026-06-28T11:21:29.930446,customer,"this is urgent, please help"
+MSG-30687,REQ-9495,2026-07-07T20:21:29.930446,customer,"this is urgent, please help"
+MSG-30688,REQ-9496,2026-07-09T12:21:29.930446,customer,please route to the right team
+MSG-30689,REQ-9497,2026-06-08T20:21:29.930446,customer,not sure which account this is under
+MSG-30690,REQ-9498,2026-06-15T23:21:29.930446,customer,checking in on progress for this ticket
+MSG-30691,REQ-9499,2026-06-14T03:21:29.930446,customer,attaching additional details as requested

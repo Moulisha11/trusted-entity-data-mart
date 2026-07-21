@@ -1,0 +1,34 @@
+version: 2
+
+models:
+  - name: mart_ai_workflow_readiness
+    description: >
+      One row per service request. Flags whether the underlying entity data
+      (account identity, location match, message clarity, duplicate status)
+      is trustworthy enough for the request to be handed to an automated
+      workflow without human review first.
+    columns:
+      - name: request_id
+        tests:
+          - unique
+          - not_null
+      - name: is_ai_ready
+        tests:
+          - not_null
+      - name: account_id
+        tests:
+          - relationships:
+              arguments:
+                to: ref('stg_accounts')
+                field: account_id
+
+  - name: mart_ticket_routing_quality
+    description: >
+      Aggregate view of AI-readiness by request type, used to monitor whether
+      automated routing coverage is improving or regressing over time.
+    columns:
+      - name: request_type
+        tests:
+          - unique
+          - not_null
+

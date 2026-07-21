@@ -1,0 +1,44 @@
+version: 2
+
+models:
+  - name: stg_accounts
+    description: Cleaned account records, one row per raw account_id. Duplicate real-world entities are NOT resolved here -- see int_entity_resolution.
+    columns:
+      - name: account_id
+        tests:
+          - unique
+          - not_null
+
+  - name: stg_service_requests
+    description: Cleaned service request records.
+    columns:
+      - name: request_id
+        tests:
+          - unique
+          - not_null
+      - name: account_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_accounts')
+                field: account_id
+      - name: status
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['open', 'in_progress', 'escalated', 'resolved', 'closed']
+
+  - name: stg_locations
+    columns:
+      - name: location_id
+        tests:
+          - unique
+          - not_null
+
+  - name: stg_contacts
+    columns:
+      - name: contact_id
+        tests:
+          - unique
+          - not_null

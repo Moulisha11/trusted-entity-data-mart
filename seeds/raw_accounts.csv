@@ -1,0 +1,61 @@
+account_id,account_name,created_date,region
+ACC-1000,"Rodriguez, Figueroa and Sanchez",2025-07-01,North-West
+ACC-1001,Doyle Ltd,2024-11-11,North-East
+ACC-1002,"Mcclain, Miller and Henderson",2025-02-06,North-East
+ACC-1003,Davis and Sons,2023-11-30,North-West
+ACC-1004,"Guzman, Hoffman and Baldwin",2024-03-23,Midwest
+ACC-1005,"Gardner, Robinson and Lawrence",2024-07-25,South-West
+ACC-1006,Blake and Sons,2025-04-25,South-West
+ACC-1007,"Henderson, Ramirez and Lewis",2024-03-28,South-West
+ACC-1008,Garcia-James,2024-03-18,North-West
+ACC-1009,Abbott-Munoz,2023-10-06,North-East
+ACC-1010,Blair PLC,2025-06-11,North-West
+ACC-1011,Dudley Group,2024-03-27,North-West
+ACC-1012,Arnold Ltd,2026-04-07,South-East
+ACC-1013,"Mcclure, Ward and Lee",2026-02-16,North-East
+ACC-1014,Williams and Sons,2023-10-06,South-East
+ACC-1015,Galloway-Wyatt,2024-04-06,Pacific
+ACC-1016,James Group,2025-07-22,North-East
+ACC-1017,"Flowers, Martin and Kelly",2024-03-11,North-East
+ACC-1018,"Adams, Zuniga and Wong",2023-12-12,North-East
+ACC-1019,"Reid, Ferguson and Sanchez",2026-05-10,South-West
+ACC-1020,Gray-Mayo,2025-04-06,South-West
+ACC-1021,"Watts, Robinson and Nguyen",2024-12-19,South-East
+ACC-1022,Perez Inc,2025-11-26,South-East
+ACC-1023,Morales-Jones,2025-12-21,North-East
+ACC-1024,"Walter, Edwards and Rios",2024-02-14,South-East
+ACC-1025,Wilkerson-Day,2023-11-04,South-West
+ACC-1026,Baker and Sons,2024-11-04,North-West
+ACC-1027,"Hoffman, Baker and Richards",2024-10-26,North-West
+ACC-1028,"Ross, Robinson and Bright",2024-12-13,North-West
+ACC-1029,"Snyder, Campos and Callahan",2025-09-26,South-East
+ACC-1030,Burton Ltd,2025-07-27,Pacific
+ACC-1031,Carlson-Cruz,2026-07-02,South-West
+ACC-1032,"Ferrell, Rice and Maddox",2023-11-05,Pacific
+ACC-1033,Frazier Inc,2024-10-03,South-East
+ACC-1034,"Dyer, Potter and Mack",2024-07-26,Midwest
+ACC-1035,Rodriguez-Graham,2026-02-18,Central
+ACC-1036,Smith-Bowen,2024-04-18,Central
+ACC-1037,"Baker, Mason and White",2024-02-14,North-East
+ACC-1038,Harrell LLC,2024-11-23,Central
+ACC-1039,"Romero, Gonzalez and Brooks",2024-10-24,Central
+ACC-1040,Ryan PLC,2024-05-21,South-West
+ACC-1041,George Group,2024-04-19,North-West
+ACC-1042,Rodriguez LLC,2026-04-26,Pacific
+ACC-1043,Allen-Allen,2024-11-17,Midwest
+ACC-1044,"Arroyo, Miller and Tucker",2026-02-18,Midwest
+ACC-1045,Spence PLC,2025-03-14,South-West
+ACC-1046,Anderson Group,2023-09-14,South-West
+ACC-1047,"Martin, Rose and Obrien",2026-07-19,Central
+ACC-1048,Hickman Ltd,2026-01-21,Midwest
+ACC-1049,"Harris, Collins and Carney",2026-06-16,North-East
+ACC-1050,GARDNER,2026-04-30,South-West
+ACC-1051,Perez Inc,2026-02-04,South-East
+ACC-1052,James Group Corp,2024-01-19,North-East
+ACC-1053,DYER,2025-01-02,Midwest
+ACC-1054,WALTER,2024-03-11,South-East
+ACC-1055,"Adams, Zuniga and Wong",2024-10-02,North-East
+ACC-1056,ADAMS,2023-09-23,North-East
+ACC-1057,Arnold Ltd Inc,2024-09-07,South-East
+ACC-1058,RODRIGUEZ LLC,2026-07-03,Pacific
+ACC-1059,"Adams, Zuniga and Wong Inc.",2024-05-06,North-East
